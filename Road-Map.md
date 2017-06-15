@@ -16,7 +16,7 @@ equally well up to take 10 months. We don't want that!
 
 We propose to start the 10 day sprint on `1 July, 2017`. 
 
-Please add your commitment to the issue: [Developer Commitments](#1).
+Please add your commitment to the issue: "Developer Commitments" in issue #1 .
 
 ---
 
