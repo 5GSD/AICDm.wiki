@@ -7,7 +7,7 @@ Sorry for the minimalistic content. WIP!
 
 - AICD Development Road Map:
 
-   - [Alpha]()
+   - [Alpha](https://github.com/5GSD/AICDm/wiki/Road-Map)
    - [Beta]()
 
 - Design Documents
